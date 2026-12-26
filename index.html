@@ -6,12 +6,16 @@
 <title>Tax, Bookkeeping &amp; Payroll in North Augusta, SC | Melvin LLC</title>
 <meta name="description" content="Tax preparation, bookkeeping, payroll and sales tax for small businesses, restaurants and farms in South Carolina and Georgia. Based in North Augusta, SC.">
 <link rel="canonical" href="https://melvinllc.com/">
+<link rel="icon" type="image/png" href="/icon.png">
+<link rel="apple-touch-icon" href="/icon.png">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Melvin LLC">
 <meta property="og:title" content="Tax, Bookkeeping &amp; Payroll in North Augusta, SC | Melvin LLC">
 <meta property="og:description" content="Tax preparation, bookkeeping, payroll and sales tax for small businesses, restaurants and farms in South Carolina and Georgia. Based in North Augusta, SC.">
 <meta property="og:url" content="https://melvinllc.com/">
 <meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://melvinllc.com/logo.png">
+<meta property="og:image:alt" content="Melvin LLC logo">
 <meta name="twitter:card" content="summary">
 <script type="application/ld+json">
 {
@@ -20,6 +24,8 @@
   "@id": "https://melvinllc.com/#business",
   "name": "Melvin LLC",
   "url": "https://melvinllc.com/",
+  "logo": "https://melvinllc.com/logo.png",
+  "image": "https://melvinllc.com/logo.png",
   "description": "Tax preparation, bookkeeping, payroll and sales tax for small businesses, restaurants and farms in South Carolina and Georgia. Based in North Augusta, SC.",
   "address": {
     "@type": "PostalAddress",
@@ -88,7 +94,10 @@ a{color:inherit}
 .wrap{max-width:1240px;margin:0 auto;padding:0 20px}
 header{border-bottom:2px solid var(--line)}
 header .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center;padding-block:16px}
-.brand{font-weight:800;font-size:22px;text-decoration:none}
+.brand{display:inline-flex;align-items:center;gap:12px;font-weight:800;font-size:22px;text-decoration:none;white-space:nowrap}
+.brand img{width:52px;height:52px;display:block}
+.contact .logo{width:170px;height:170px;display:block}
+.contact-side{display:flex;flex-wrap:wrap;gap:28px;align-items:center}
 nav{display:flex;flex-wrap:wrap;gap:18px;font-weight:600}
 nav a{text-decoration:none;padding:10px 0}
 nav a:hover,nav a:focus-visible{text-decoration:underline}
@@ -110,6 +119,14 @@ h2{font-weight:800;font-size:clamp(28px,3.6vw,40px);line-height:1.05;margin:0 0 
 .svc{padding:24px;border:1px solid var(--line)}
 .svc h3{margin:0 0 8px;font-size:21px;font-weight:800}
 .svc p{margin:0;color:var(--soft)}
+.svc p.more{margin-top:14px;font-weight:600;color:var(--ink)}
+.crumb{margin:0 0 14px;font-size:15px;color:var(--soft)}
+.page-top{border-bottom:2px solid var(--line)}
+.page-top .lead{max-width:40em}
+.plain{max-width:44em}
+.plain p{margin:0 0 16px}
+.list{margin:0;padding-left:22px}
+.list li{margin:0 0 10px}
 .svc ul{margin:10px 0 0;padding-left:20px;color:var(--soft)}
 .who{background:var(--pink);color:var(--pinkink)}
 .who-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:28px}
@@ -135,7 +152,7 @@ footer .wrap{padding-block:24px;font-size:15px;color:var(--soft);display:flex;fl
 <body>
 <header>
   <div class="wrap">
-    <a class="brand" href="#top">Melvin LLC</a>
+    <a class="brand" href="#top"><img src="icon.png" width="52" height="52" alt="">Melvin LLC</a>
     <nav aria-label="Sections">
       <a href="#services">Services</a>
       <a href="#who">Who I serve</a>
@@ -163,12 +180,12 @@ footer .wrap{padding-block:24px;font-size:15px;color:var(--soft);display:flex;fl
           <rect x="0" y="40" width="300" height="190" fill="#ffd6e0"/>
           <path d="M-14 40 H314 L294 92 H6Z" fill="#fff"/>
           <g fill="#04140d"><path d="M14 40 H54 L46 92 H6Z"/><path d="M94 40 H134 L126 92 H86Z"/><path d="M174 40 H214 L206 92 H166Z"/><path d="M254 40 H294 L294 92 H246Z"/></g>
-          <path d="M6 92 q20 18 40 0 q20 18 40 0 q20 18 40 0 q20 18 40 0 q20 18 40 0 q20 18 40 0 q20 18 40 0 q20 18 40 0" fill="#fff" stroke="#04140d" stroke-width="3"/>
+          <path d="M6 92 q18 18 36 0 q18 18 36 0 q18 18 36 0 q18 18 36 0 q18 18 36 0 q18 18 36 0 q18 18 36 0 q18 18 36 0" fill="#fff" stroke="#04140d" stroke-width="3"/>
           <rect x="24" y="128" width="130" height="80" fill="#04140d" opacity=".85"/>
           <rect x="184" y="120" width="76" height="110" fill="#04140d"/>
           <circle cx="248" cy="178" r="4" fill="#ffd6e0"/>
           <rect x="-10" y="0" width="320" height="40" fill="#04140d"/>
-          <g fill="#ffd6e0"><rect x="20" y="14" width="160" height="12" rx="6"/></g>
+          <text x="150" y="29" text-anchor="middle" font-family="Schibsted Grotesk,system-ui,sans-serif" font-weight="800" font-size="25" letter-spacing="2" fill="#ffd6e0">MELVIN LLC</text>
         </g>
         <g transform="translate(390 120) rotate(4)">
           <path d="M0 0 H150 V200 l-12 -10 l-13 10 l-12 -10 l-13 10 l-12 -10 l-13 10 l-12 -10 l-13 10 l-12 -10 l-13 10 l-12 -10 l-13 10 Z" fill="#fff"/>
@@ -190,16 +207,19 @@ footer .wrap{padding-block:24px;font-size:15px;color:var(--soft);display:flex;fl
           <h3>Tax preparation</h3>
           <p>Individual and business returns, including farm returns.</p>
           <ul><li>Personal returns</li><li>Sole proprietors and farms</li><li>Partnerships and S corporations</li></ul>
+          <p class="more"><a href="taxes.html">More about tax preparation</a></p>
         </div>
         <div class="svc">
           <h3>Bookkeeping</h3>
           <p>Books kept up to date so you always know where you stand.</p>
           <ul><li>Monthly bookkeeping</li><li>Bank and card reconciliations</li><li>Year-end financial statements</li><li>Catch-up and cleanup work</li></ul>
+          <p class="more"><a href="bookkeeping.html">More about bookkeeping</a></p>
         </div>
         <div class="svc">
           <h3>Payroll</h3>
           <p>Payroll run on time, every time, with the filings handled.</p>
           <ul><li>Regular payroll processing</li><li>W-2s at year end</li><li>Help switching payroll providers</li></ul>
+          <p class="more"><a href="payroll.html">More about payroll</a></p>
         </div>
         <div class="svc">
           <h3>1099s</h3>
@@ -222,7 +242,7 @@ footer .wrap{padding-block:24px;font-size:15px;color:var(--soft);display:flex;fl
         <div><h3>Restaurants</h3><p>Payroll with tips, sales tax and books kept current, so you can see your margins every month.</p></div>
         <div><h3>Small businesses</h3><p>Local shops, trades and service businesses that need steady bookkeeping and payroll.</p></div>
         <div><h3>Farms</h3><p>Family farms and growers who want books and returns that fit how a farm actually runs.</p></div>
-        <div><h3>New businesses</h3><p>Startups and smaller businesses are welcome. Getting set up right from the start saves trouble later.</p></div>
+        <div><h3>New businesses</h3><p>Startups and smaller businesses are welcome. Getting set up right from the start saves trouble later. Military spouse or veteran with a small business here? I'd be glad to help.</p></div>
       </div>
     </div>
   </section>
@@ -242,7 +262,7 @@ footer .wrap{padding-block:24px;font-size:15px;color:var(--soft);display:flex;fl
     <div class="wrap pad">
       <h2>Common questions</h2>
       <div class="how">
-        <div><h3>Who does taxes and bookkeeping in North Augusta, SC?</h3><p>Melvin LLC does. It's a small practice based in North Augusta, serving clients throughout South Carolina and Georgia.</p></div>
+        <div><h3>Who does taxes and bookkeeping in North Augusta, SC?</h3><p>Melvin LLC does. It's a small practice based in North Augusta, serving the CSRA and clients throughout South Carolina and Georgia.</p></div>
         <div><h3>Do you do personal tax returns too?</h3><p>Yes. I prepare personal returns as well as returns for sole proprietors, farms, partnerships and S corporations.</p></div>
         <div><h3>Can you catch up books that are behind?</h3><p>Yes. Catch-up and cleanup work is part of my bookkeeping service, along with monthly bookkeeping and reconciliations.</p></div>
         <div><h3>Can you take over payroll from another provider?</h3><p>Yes. I help with switching payroll providers, then handle regular payroll processing and W-2s at year end.</p></div>
@@ -259,14 +279,18 @@ footer .wrap{padding-block:24px;font-size:15px;color:var(--soft);display:flex;fl
         <div>
           <p class="big"><a href="mailto:johnmelvin@melvinllc.com">johnmelvin@melvinllc.com</a></p>
           <p>Email is the best way to reach me. Tell me a little about your business and what you need, and I'll get back to you.</p>
+          <p>Rather talk it through? Press <strong>Book a call</strong>, pick a time that works for you, and we'll meet on Google Meet.</p>
           <div class="btns">
             <a class="btn light" href="mailto:johnmelvin@melvinllc.com">Email me</a>
             <a class="btn" href="https://calendar.app.google/jTNay3KMjEdAptqNA">Book a call</a>
           </div>
         </div>
-        <div>
+        <div class="contact-side">
+          <img class="logo" src="logo.png" width="170" height="170" loading="lazy" alt="Melvin LLC logo: a cross on a mountain peak above a winding path, with Matthew 17:20">
+          <div>
           <p><strong>Based in</strong><br>North Augusta, South Carolina</p>
-          <p><strong>Serving</strong><br>Clients throughout South Carolina and Georgia</p>
+          <p><strong>Serving</strong><br>The CSRA, including Augusta, Aiken, Evans, Martinez and Grovetown, and clients throughout South Carolina and Georgia</p>
+          </div>
         </div>
       </div>
     </div>
